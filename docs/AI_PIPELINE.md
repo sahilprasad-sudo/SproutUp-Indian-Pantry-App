@@ -1,0 +1,9 @@
+# AI Pipeline
+
+Sprout uses a lightweight, protocol-oriented prompt-chaining layer inside `Sprout/AI/` inspired by LangChain concepts.
+
+## Components
+
+- `LangChainCore.swift` — defines `LLMProvider`, `AIError`, `promptTemplate`, the `ChatModel` protocol, and `jsonOutputParser` for typed decoding.
+- `OpenAIService.swift` — concrete `ChatModel` implementation targeting OpenAI's Chat Completions API (`gpt-4o-mini`).
+- `EnvLoader.swift` — resolves API keys (`GEMINI_API_KEY`, `GOOGLE_API_KEY`, `OPEN_API_KEY`) from environment configuration.
