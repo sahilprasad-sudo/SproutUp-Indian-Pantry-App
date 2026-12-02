@@ -7,3 +7,11 @@ Sprout uses a lightweight, protocol-oriented prompt-chaining layer inside `Sprou
 - `LangChainCore.swift` — defines `LLMProvider`, `AIError`, `promptTemplate`, the `ChatModel` protocol, and `jsonOutputParser` for typed decoding.
 - `OpenAIService.swift` — concrete `ChatModel` implementation targeting OpenAI's Chat Completions API (`gpt-4o-mini`).
 - `EnvLoader.swift` — resolves API keys (`GEMINI_API_KEY`, `GOOGLE_API_KEY`, `OPEN_API_KEY`) from environment configuration.
+
+## Provider Switching
+
+New LLM providers (such as Gemini) conform to the `ChatModel` protocol so UI views and `SproutStore` remain decoupled from vendor-specific HTTP payloads.
+
+## Error Handling
+
+All parsing, network, and configuration failures map cleanly to `AIError` cases so the UI can surface user-friendly messages and retry prompts.
