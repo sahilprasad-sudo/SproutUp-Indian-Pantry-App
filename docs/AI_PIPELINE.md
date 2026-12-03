@@ -15,3 +15,9 @@ New LLM providers (such as Gemini) conform to the `ChatModel` protocol so UI vie
 ## Error Handling
 
 All parsing, network, and configuration failures map cleanly to `AIError` cases so the UI can surface user-friendly messages and retry prompts.
+
+## Prompt & Output Guidelines
+
+- Keep system prompts concise and grounded in Indian kitchen terminology (Hinglish aliases, regional staples, common pack sizes).
+- Always request strict JSON matching a `Codable` schema when parsing grocery lists.
+- Validate decoded quantities and categories before mutating local SwiftData models.
