@@ -14,3 +14,7 @@ Local persistence is built on **SwiftData**, coordinated through `SproutStore` (
 - **ShoppingList** — title, household scope, linked items, shareable text snapshot.
 - **RecipeDraft** — dish name, required ingredients, matched pantry items, missing items list.
 - **UserProfile** — household size, dietary preferences, preferred AI provider.
+
+## Schema Evolution
+
+When modifying `@Model` properties, prefer lightweight migrations (optional fields with default values) or add a versioned `Schema` plan before shipping to TestFlight users.
