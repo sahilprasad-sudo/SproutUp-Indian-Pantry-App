@@ -8,3 +8,9 @@ Thanks for helping improve **Sprout**.
 2. Keep changes focused and well-scoped.
 3. Follow conventional commit prefixes (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`).
 4. Verify the project compiles in Xcode before opening a pull request.
+
+## Pull Request Checklist
+
+- [ ] No secrets or local `.env` files included.
+- [ ] New files are added to the appropriate Xcode target.
+- [ ] Documentation updated if setup or architecture changed.
