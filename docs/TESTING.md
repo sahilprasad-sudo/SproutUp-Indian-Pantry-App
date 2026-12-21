@@ -14,3 +14,9 @@ Manual verification checklist for core Sprout flows.
 - [ ] Implicit quantities (e.g., "thoda jeera aur ek packet dahi").
 - [ ] Ambiguous items return sensible default categories.
 - [ ] Invalid JSON responses fail gracefully via `jsonOutputParser`.
+
+## Future Vision / Parchi Test Cases
+
+- [ ] Low-light or slightly tilted handwritten grocery slips.
+- [ ] Mixed Hindi/English item names and shorthand weights.
+- [ ] Duplicate items collapsed with combined quantities.
