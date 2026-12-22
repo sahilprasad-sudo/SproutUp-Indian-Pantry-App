@@ -14,3 +14,7 @@ Thanks for helping improve **Sprout**.
 - [ ] No secrets or local `.env` files included.
 - [ ] New files are added to the appropriate Xcode target.
 - [ ] Documentation updated if setup or architecture changed.
+
+## Local Cleanup
+
+Use `cleanup.sh` if you need to clear temporary build artifacts before rebuilding in Xcode.
