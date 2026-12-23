@@ -21,3 +21,8 @@ All parsing, network, and configuration failures map cleanly to `AIError` cases 
 - Keep system prompts concise and grounded in Indian kitchen terminology (Hinglish aliases, regional staples, common pack sizes).
 - Always request strict JSON matching a `Codable` schema when parsing grocery lists.
 - Validate decoded quantities and categories before mutating local SwiftData models.
+
+## Resilience & Rate Limits
+
+- Debounce user-triggered AI actions to avoid duplicate API requests.
+- Consider exponential backoff for transient HTTP `429` or `5xx` responses.
