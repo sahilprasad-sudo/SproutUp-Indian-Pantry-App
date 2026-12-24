@@ -18,3 +18,8 @@ Local persistence is built on **SwiftData**, coordinated through `SproutStore` (
 ## Schema Evolution
 
 When modifying `@Model` properties, prefer lightweight migrations (optional fields with default values) or add a versioned `Schema` plan before shipping to TestFlight users.
+
+## Offline-First Behavior
+
+- Keep pantry list browsing and editing instant via SwiftData even without connectivity.
+- Queue AI requests and cloud sync mutations safely when offline.
