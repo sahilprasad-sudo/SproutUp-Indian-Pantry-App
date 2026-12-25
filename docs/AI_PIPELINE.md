@@ -26,3 +26,8 @@ All parsing, network, and configuration failures map cleanly to `AIError` cases 
 
 - Debounce user-triggered AI actions to avoid duplicate API requests.
 - Consider exponential backoff for transient HTTP `429` or `5xx` responses.
+
+## Environment Keys
+
+- `OPEN_API_KEY` — used by `OpenAIService`.
+- `GEMINI_API_KEY` / `GOOGLE_API_KEY` — reserved for upcoming Gemini provider integration.
