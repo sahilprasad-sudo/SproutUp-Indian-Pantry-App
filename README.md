@@ -86,7 +86,7 @@ See [SETUP.md](SETUP.md) and [ARCHITECTURE.md](ARCHITECTURE.md) for full details
 
 ### Environment Variables
 
-From `env.example`:
+From `env.example` :
 
 ```env
 OPENAI_API_KEY=your_openai_key_here
